@@ -16,6 +16,7 @@ public class Test {
         numbers.add(80);
         numbers.add(90);
         numbers.add(100);
+        numbers.add(57);
 
        
         System.out.println("Original List: " + numbers);
